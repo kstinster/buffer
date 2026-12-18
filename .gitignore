@@ -1,0 +1,6 @@
+build/
+.DS_Store
+Agents.md
+AGENTS.md
+CLAUDE.md
+.claude/
